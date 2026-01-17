@@ -12,3 +12,6 @@ cdk.out/
 
 # pnpm
 .pnpm-debug.log
+
+# lambda responses
+response.json
