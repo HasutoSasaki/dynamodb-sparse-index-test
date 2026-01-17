@@ -1,0 +1,14 @@
+# Node/TypeScript
+node_modules/
+dist/
+coverage/
+
+# AWS CDK
+cdk.out/
+
+# Env/OS
+.env
+.DS_Store
+
+# pnpm
+.pnpm-debug.log
